@@ -42,7 +42,7 @@ npm install
 npm run dev
 ```
 
-The backend reads its port and MongoDB connection string from `backend/config.js`.
+Before starting the backend, copy `backend/.env.example` to `backend/.env` and set `MONGODB_URL` to your MongoDB connection string. When deploying, set `MONGODB_URL` as an environment variable in Vercel.
 
 ## Project layout
 
