@@ -2,8 +2,6 @@
 
 A full-stack bookstore app on the MERN stack: add, browse, edit and delete books.
 
-**Live demo:** https://book-store-mern-coral.vercel.app
-
 ## Stack
 
 - **Frontend:** React 18, Vite, React Router, Tailwind CSS, Axios, notistack (toast messages)
